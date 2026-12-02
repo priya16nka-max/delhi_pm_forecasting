@@ -1,0 +1,39 @@
+site_id,station,agency,used_in_model,latitude,longitude,coord_source
+5024,Alipur,DPCC,yes,28.815329,77.15301,public CPCB / DPCC / IMD station listings
+301,Anand Vihar,DPCC,yes,28.647622,77.315809,public CPCB / DPCC / IMD station listings
+1420,Ashok Vihar,DPCC,yes,28.695381,77.181665,public CPCB / DPCC / IMD station listings
+108,Aya Nagar,IMD,yes,28.470691,77.109936,public CPCB / DPCC / IMD station listings
+1560,Bawana,DPCC,yes,28.7762,77.051074,public CPCB / DPCC / IMD station listings
+104,Burari Crossing,IMD,no,28.7257,77.2012,public CPCB / DPCC / IMD station listings
+103,CRRI Mathura Road,IMD,yes,28.551201,77.273574,public CPCB / DPCC / IMD station listings
+5393,Chandni Chowk,IITM,no,28.656756,77.227234,public CPCB / DPCC / IMD station listings
+118,DTU,CPCB,yes,28.75005,77.111262,public CPCB / DPCC / IMD station listings
+1421,Dr. Karni Singh Shooting Range,DPCC,yes,28.4986,77.2648,public CPCB / DPCC / IMD station listings
+1422,Dwarka-Sector 8,DPCC,yes,28.571027,77.071901,public CPCB / DPCC / IMD station listings
+106,IGI Airport (T3),IMD,yes,28.562776,77.118005,public CPCB / DPCC / IMD station listings
+114,IHBAS Dilshad Garden,CPCB,yes,28.681174,77.302523,public CPCB / DPCC / IMD station listings
+117,ITO,CPCB,yes,28.628624,77.24106,public CPCB / DPCC / IMD station listings
+1423,Jahangirpuri,DPCC,yes,28.73282,77.170633,public CPCB / DPCC / IMD station listings
+1424,Jawaharlal Nehru Stadium,DPCC,yes,28.58028,77.233829,public CPCB / DPCC / IMD station listings
+109,Lodhi Road,IMD,yes,28.5883,77.2217,public CPCB / DPCC / IMD station listings
+5395,Lodhi Road,IITM,no,28.5883,77.2217,public CPCB / DPCC / IMD station listings
+1425,Major Dhyan Chand National Stadium,DPCC,yes,28.6113,77.2377,public CPCB / DPCC / IMD station listings
+122,Mandir Marg,DPCC,yes,28.636429,77.201067,public CPCB / DPCC / IMD station listings
+1561,Mundka,DPCC,yes,28.6847,77.0766,public CPCB / DPCC / IMD station listings
+115,NSIT Dwarka,CPCB,yes,28.60909,77.032541,public CPCB / DPCC / IMD station listings
+1426,Narela,DPCC,yes,28.822836,77.101981,public CPCB / DPCC / IMD station listings
+1429,Nehru Nagar,DPCC,yes,28.56789,77.250515,public CPCB / DPCC / IMD station listings
+105,North Campus DU,IMD,yes,28.657381,77.158545,public CPCB / DPCC / IMD station listings
+1428,Okhla Phase-2,DPCC,yes,28.5308,77.2713,public CPCB / DPCC / IMD station listings
+1431,Patparganj,DPCC,yes,28.623748,77.287205,public CPCB / DPCC / IMD station listings
+125,Punjabi Bagh,DPCC,yes,28.674,77.131,public CPCB / DPCC / IMD station listings
+107,Pusa,IMD,yes,28.63611,77.173332,public CPCB / DPCC / IMD station listings
+1563,Pusa,DPCC,yes,28.63611,77.173332,public CPCB / DPCC / IMD station listings
+124,R K Puram,DPCC,yes,28.5632,77.1869,public CPCB / DPCC / IMD station listings
+1430,Rohini,DPCC,yes,28.732528,77.11992,public CPCB / DPCC / IMD station listings
+113,Shadipur,CPCB,yes,28.6515,77.1473,public CPCB / DPCC / IMD station listings
+119,Sirifort,CPCB,yes,28.5504,77.2159,public CPCB / DPCC / IMD station listings
+1432,Sonia Vihar,DPCC,yes,28.710508,77.249485,public CPCB / DPCC / IMD station listings
+1562,Sri Aurobindo Marg,DPCC,yes,28.5313,77.1902,public CPCB / DPCC / IMD station listings
+1435,Vivek Vihar,DPCC,yes,28.672342,77.31526,public CPCB / DPCC / IMD station listings
+1434,Wazirpur,DPCC,yes,28.699793,77.165453,public CPCB / DPCC / IMD station listings

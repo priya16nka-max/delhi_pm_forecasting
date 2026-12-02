@@ -1,4 +1,3 @@
-# delhi_pm_forecasting
 # Multi-horizon PM2.5 and PM10 forecasting across Delhi's monitoring network
 
 Code for the paper *"Multi-horizon PM2.5 and PM10 forecasting across Delhi's monitoring network"* (submitted to *Environmental Monitoring and Assessment*).
@@ -111,4 +110,3 @@ Air-quality and meteorological data: Central Pollution Control Board (CPCB), Del
 ## License
 
 Code: MIT License (see `LICENSE`). The data files keep the terms of their original providers.
-
